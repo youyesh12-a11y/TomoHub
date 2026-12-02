@@ -1,0 +1,92 @@
+/* main.css */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 20px;
+    font-family: "Segoe UI", "Hiragino Kaku Gothic ProN", sans-serif;
+    background-color: #0f172a;
+    color: #f8fafc;
+    line-height: 1.7;
+}
+
+.container {
+    max-width: 720px;
+    margin: 0 auto;
+    background-color: #1e293b;
+    padding: 32px;
+    border-radius: 16px;
+    border: 1px solid #334155;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 24px;
+}
+
+header img {
+    width: 72px;
+    height: 72px;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+h1 {
+    margin: 0;
+    font-size: 32px;
+    color: #1076a2;
+}
+
+p {
+    margin: 0 0 24px;
+    font-size: 17px;
+    color: #e2e8f0;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #2563eb;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+.btn:hover {
+    background-color: #1e40af;
+}
+/* カード1枚のデザイン */
+.card {
+    background-color: #0f172a;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 18px;
+    transition: transform 0.15s ease, border-color 0.15s ease;
+}
+/* マウスを乗せたときに少し浮き上がらせる */
+.card:hover {
+    transform: translateY(-4px);
+    border-color: #38bdf8;
+}
+
+.tag {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: bold;
+    color: #38bdf8;
+    background-color: rgba(56, 189, 248, 0.12);
+    padding: 3px 8px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    margin: 0 0 8px;
+    font-size: 18px;
+    color: #ffffff;
+}
